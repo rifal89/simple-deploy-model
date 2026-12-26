@@ -6,8 +6,6 @@ Model dilatih di sesi_4_ml_lite.ipynb dan di-load di sini.
 
 Jalankan dengan: streamlit run iris_app.py
 """
-
-from mlflow import tensorflow
 import streamlit as st
 import joblib
 import numpy as np
